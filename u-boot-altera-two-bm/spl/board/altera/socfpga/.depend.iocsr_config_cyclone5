@@ -1,0 +1,3 @@
+/cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0925_QSPI_Eeprom_rs232_nologic_commu_20M/proj/software/spl_bsp/uboot-socfpga/spl/board/altera/socfpga/iocsr_config_cyclone5.o: \
+ iocsr_config_cyclone5.c \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0925_QSPI_Eeprom_rs232_nologic_commu_20M/proj/software/spl_bsp/uboot-socfpga/board/altera/socfpga/iocsr_config_cyclone5.h

@@ -1,0 +1,31 @@
+	.syntax unified
+	.arch armv7-a
+	.fpu softvfp
+	.eabi_attribute 20, 1
+	.eabi_attribute 21, 1
+	.eabi_attribute 23, 3
+	.eabi_attribute 24, 1
+	.eabi_attribute 25, 1
+	.eabi_attribute 26, 2
+	.eabi_attribute 30, 4
+	.eabi_attribute 34, 1
+	.eabi_attribute 18, 4
+	.thumb
+	.file	"NUL"
+	.text
+.Ltext0:
+	.cfi_sections	.debug_frame
+.Letext0:
+	.section	.debug_line,"",%progbits
+.Ldebug_line0:
+	.section	.debug_str,"MS",%progbits,1
+.LASF0:
+	.ascii	"F:\\chenyuqin\\SOC\\201805\\core_board_V2_QSPI\\080"
+	.ascii	"6_PIO_EMIF_LOCKED_discharge_QSPI\\proj\\software\\s"
+	.ascii	"pl_bsp\\uboot-socfpga\\examples\\standalone\000"
+.LASF1:
+	.ascii	"GNU C 4.9.2 -mfloat-abi=soft -mthumb -mthumb-interw"
+	.ascii	"ork -mabi=aapcs-linux -march=armv7-a -g -Os -fno-co"
+	.ascii	"mmon -ffixed-r8 -fno-builtin -ffreestanding -fno-st"
+	.ascii	"ack-protector -fstack-usage -fno-toplevel-reorder\000"
+	.ident	"GCC: (Sourcery CodeBench Lite 2015.05-11) 4.9.2"

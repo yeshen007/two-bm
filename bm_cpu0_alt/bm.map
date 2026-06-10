@@ -1,0 +1,1418 @@
+Archive member included because of file (symbol)
+
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+                              AMP_BM_REF_DESIGN/main.o (memcmp)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+                              AMP_BM_REF_DESIGN/main.o (memcpy)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+                              AMP_BM_REF_DESIGN/mm.o (memset)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+                              AMP_BM_REF_DESIGN/alt_16550_buffer.o (strlen)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+                              AMP_BM_REF_DESIGN/bmlog.o (vsnprintf)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o) (_impure_ptr)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o) (_svfprintf_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (_dtoa_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (_localeconv_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (_malloc_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (memchr)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o) (__malloc_lock)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o) (_Balloc)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o) (_sbrk_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (__fpclassifyd)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o) (strcmp)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (__ssprint_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o) (_calloc_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o) (_free_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o) (memmove)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o) (_realloc_r)
+c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o) (errno)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o)
+                              AMP_BM_REF_DESIGN/cache.o (__aeabi_uidiv)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_dvmd_tls.o)
+                              C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_addsubdf3.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o) (__aeabi_dsub)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivdf3.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o) (__aeabi_dmul)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_cmpdf2.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o) (__aeabi_dcmpeq)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_fixdfsi.o)
+                              c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o) (__aeabi_d2iz)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivsf3.o)
+                              AMP_BM_REF_DESIGN/main.o (__aeabi_fmul)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_aeabi_uldivmod.o)
+                              AMP_BM_REF_DESIGN/alt_clock_manager.o (__aeabi_uldivmod)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o)
+                              C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_aeabi_uldivmod.o) (__gnu_uldivmod_helper)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+                              C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o) (__divdi3)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+                              C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o) (__udivdi3)
+C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_clzsi2.o)
+                              C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o) (__clzsi2)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+mem_max_addr        0x4               AMP_BM_REF_DESIGN/memlib.o
+mem_heap            0x4               AMP_BM_REF_DESIGN/memlib.o
+PageTable           0x4000            AMP_BM_REF_DESIGN/mmu.o
+mem_brk             0x4               AMP_BM_REF_DESIGN/memlib.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000000                . = 0x0
+                0x00000000                _heap_bottom = .
+                0x10000000                . = 0x10000000
+                0x10000000                _heap_top = .
+                0x1e000000                . = 0x1e000000
+
+.text           0x1e000000    0x1fb50
+ AMP_BM_REF_DESIGN/start.o(.text)
+ .text          0x1e000000      0x230 AMP_BM_REF_DESIGN/start.o
+                0x1e000000                start
+                0x1e0001c8                ledblink
+                0x1e0001dc                ledblink1
+                0x1e000200                secondary_trampoline
+                0x1e000210                secondary_trampoline_end
+ *(.text)
+ .text          0x1e000230     0x16f0 AMP_BM_REF_DESIGN/main.o
+                0x1e000284                gree_cache_l2_invalidate_all
+                0x1e0002fc                gree_cache_l2_purge_all
+                0x1e000374                gree_cache_l2_is_enabled
+                0x1e0003c0                gree_cache_l2_disable
+                0x1e0003f8                gree_cache_l2_enable
+                0x1e000430                gree_cache_l2_int_status_clear
+                0x1e000480                gree_cache_l2_init
+                0x1e000508                gree_cache_l2_prefetch_enable
+                0x1e000540                gree_cache_l2_parity_enable
+                0x1e0005a0                gree_cache_system_enable
+                0x1e0007d0                led17_on
+                0x1e000818                led17_off
+                0x1e000860                led17_blink
+                0x1e0008a8                led15_on
+                0x1e0008f0                led15_off
+                0x1e000938                led15_blink
+                0x1e000980                led53_off
+                0x1e0009c8                led53_on
+                0x1e000a10                led53_blink
+                0x1e000a58                delayN
+                0x1e000a98                delayN1
+                0x1e000ad4                delayN2
+                0x1e000b10                gic_sgi0_handler
+                0x1e000b3c                gic_sgi1_handler
+                0x1e000b74                gic_sgi2_handler
+                0x1e000bac                gic_sgi3_handler
+                0x1e000be4                gic_sgi0_init
+                0x1e000c0c                gic_sgi1_init
+                0x1e000c34                gic_sgi2_init
+                0x1e000c5c                gic_sgi3_init
+                0x1e000c84                InitPeripheral
+                0x1e000d48                boot_bm_on_cpu1
+                0x1e000dd4                debug_handler
+                0x1e000dec                byte_memset
+                0x1e000e68                word_memset
+                0x1e000f04                float_memset
+                0x1e000fa0                raw_memcmp
+                0x1e00103c                normal_mul_verify
+                0x1e001148                normal_div_verify
+                0x1e001254                normal_float_mul
+                0x1e0012f0                normal_float_div
+                0x1e00138c                set_mutex_semaphore_flag
+                0x1e0013d8                verify
+                0x1e001458                mrand
+                0x1e0014b4                watchdog_disable
+                0x1e001520                main
+                0x1e00165c                PDI_Interrupt_Init
+                0x1e0016e0                init_global_int
+                0x1e00172c                enable_global_int
+                0x1e001778                disable_global_int
+                0x1e0017c4                fpga_interrupt_init
+                0x1e001854                socfpga_int_config
+                0x1e0018dc                fpga_int_callback
+                0x1e0018fc                sgi0_callback
+ .text          0x1e001920       0xb0 AMP_BM_REF_DESIGN/exception.o
+                0x1e001920                CPU_ARM_ExceptUndefInstrHndlr
+                0x1e001930                CPU_ARM_ExceptSwiHndlr
+                0x1e001940                CPU_ARM_ExceptPrefetchAbortHndlr
+                0x1e001954                CPU_ARM_ExceptDataAbortHndlr
+                0x1e001968                CPU_ARM_ExceptFiqHndlr
+                0x1e001990                CPU_ARM_ExceptIrqHndlr
+ .text          0x1e0019d0      0x97c AMP_BM_REF_DESIGN/gic.o
+                0x1e001a4c                gic_raise_interrupt
+                0x1e001a88                gic_Int_vect_clr
+                0x1e001abc                gic_Int_vect_set
+                0x1e001af8                gic_Int_cb
+                0x1e001b38                gic_Int_clr
+                0x1e001b68                gic_Int_dis
+                0x1e001bc8                gic_Int_dis_all
+                0x1e001bf8                gic_Int_en
+                0x1e001c58                gic_Int_cfg_target
+                0x1e001cb0                cpu0_gic_init
+                0x1e001e10                cpu1_gic_init
+                0x1e001f38                get_vect_table_addr
+                0x1e001f58                get_vect_entry_parg
+                0x1e001f9c                gic_Int_pri
+                0x1e002040                gic_Int_cfg
+                0x1e002180                gic_Int_vect_reg
+                0x1e0021dc                gic_Int_vect_unreg
+                0x1e002228                except_handler
+                0x1e00225c                identify_and_clear_source
+                0x1e0022b8                identify_source
+                0x1e0022f8                C_irq_handler
+ .text          0x1e00234c      0x248 AMP_BM_REF_DESIGN/mmu.o
+                0x1e00234c                build_PGTL
+ .text          0x1e002594      0x3cc AMP_BM_REF_DESIGN/bmlog.o
+                0x1e002594                serial0_putc
+                0x1e0025e8                uartputs
+                0x1e002638                yeshenputs
+                0x1e002680                _sbrk
+                0x1e00271c                vscnprintf
+                0x1e002790                bmlog
+                0x1e0028c0                uartprintf
+ .text          0x1e002960       0x68 AMP_BM_REF_DESIGN/l2lock.o
+                0x1e002960                lock_code_data_section_to_L2
+                0x1e002978                LockCodeData
+ .text          0x1e0029c8      0x438 AMP_BM_REF_DESIGN/cache.o
+                0x1e002a1c                L1DCacheFlush
+                0x1e002b4c                L1DCacheInvalid
+                0x1e002c7c                L1ICacheInvalid
+                0x1e002ca4                L1DCacheDisable
+                0x1e002cc4                L1DCacheEnable
+                0x1e002cf8                L1ICacheDisable
+                0x1e002d24                L1ICacheEnable
+                0x1e002d60                BML2CacheFlush
+                0x1e002d98                LockL2Ways
+ .text          0x1e002e00      0x550 AMP_BM_REF_DESIGN/helper.o
+                0x1e002e00                neon_addd
+                0x1e002e30                neon_addq
+                0x1e002e60                normal_addl
+                0x1e002e90                neon_subd
+                0x1e002ec0                neon_subq
+                0x1e002ef0                normal_subl
+                0x1e002f20                vfp_float_mul
+                0x1e002f50                vfp_float_div
+                0x1e002f80                vfp_mul_verify
+                0x1e002fd0                vfp_div_verify
+                0x1e003020                neon_addd_noverify
+                0x1e003050                neon_subd_noverify
+                0x1e003080                neon_addq_noverify
+                0x1e0030c0                neon_subq_noverify
+                0x1e003100                vfp_mul_noverify
+                0x1e003120                vfp_div_noverify
+                0x1e003140                lock_mutex
+                0x1e003170                lock_mutex_noblock
+                0x1e0031b0                unlock_mutex
+                0x1e0031d0                unlock_mutex_noblock
+                0x1e0031f0                sem_dec
+                0x1e003220                sem_dec_noblock
+                0x1e003260                sem_inc
+                0x1e003280                sem_inc_noblock
+                0x1e0032a0                init_mutex
+                0x1e0032e0                init_semaphore
+ .text          0x1e003350       0xf0 AMP_BM_REF_DESIGN/memlib.o
+                0x1e003350                mem_init
+                0x1e0033a8                mem_sbrk
+ .text          0x1e003440      0xaec AMP_BM_REF_DESIGN/mm.o
+                0x1e003440                mm_init
+                0x1e003538                mm_malloc
+                0x1e003624                mm_calloc
+                0x1e00369c                mm_realloc
+                0x1e00375c                mm_free
+                0x1e0037c4                mm_sbrk
+ .text          0x1e003f2c     0x1784 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+                0x1e003f2c                alt_gpio_init
+                0x1e003f60                alt_gpio_uninit
+                0x1e003f98                alt_gpio_port_datadir_set
+                0x1e004078                alt_gpio_port_datadir_get
+                0x1e00410c                alt_gpio_port_data_write
+                0x1e0041ec                alt_gpio_port_data_read
+                0x1e004280                alt_gpio_port_int_type_set
+                0x1e004360                alt_gpio_port_int_type_get
+                0x1e0043f4                alt_gpio_port_int_pol_set
+                0x1e0044d4                alt_gpio_port_int_pol_get
+                0x1e004568                alt_gpio_port_debounce_set
+                0x1e004648                alt_gpio_port_debounce_get
+                0x1e0046dc                alt_gpio_port_sync_set
+                0x1e004784                alt_gpio_port_sync_get
+                0x1e004818                alt_gpio_port_config
+                0x1e004980                alt_gpio_port_int_enable
+                0x1e004a44                alt_gpio_port_int_disable
+                0x1e004b00                alt_gpio_port_int_enable_get
+                0x1e004b88                alt_gpio_port_int_mask_set
+                0x1e004c68                alt_gpio_port_int_mask_get
+                0x1e004cf0                alt_gpio_port_int_status_get
+                0x1e004d78                alt_gpio_port_int_status_clear
+                0x1e004e24                alt_gpio_port_idcode_get
+                0x1e004eac                alt_gpio_port_ver_get
+                0x1e004f34                alt_gpio_bit_config
+                0x1e004fc0                alt_gpio_bitconfig_get
+                0x1e005154                alt_gpio_group_config
+                0x1e005320                alt_gpio_group_config_get
+                0x1e005400                alt_gpio_group_config_get2
+                0x1e0054f4                alt_gpio_bit_to_pid
+                0x1e005568                alt_gpio_bit_to_port_pin
+                0x1e0055e4                alt_gpio_port_pin_to_bit
+ .text          0x1e0056b0      0x244 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+                0x1e0056b0                alt_bridge_init
+                0x1e0057f8                alt_bridge_uninit
+ .text          0x1e0058f4     0xa2e8 AMP_BM_REF_DESIGN/alt_clock_manager.o
+                0x1e00595c                alt_clk_plls_settle_wait
+                0x1e005b5c                alt_clk_lock_status_clear
+                0x1e005bbc                alt_clk_lock_status_get
+                0x1e005be8                alt_clk_pll_is_locked
+                0x1e005ca4                alt_clk_safe_mode_clear
+                0x1e005d38                alt_clk_is_in_safe_mode
+                0x1e005e04                alt_clk_pll_bypass_disable
+                0x1e0061c4                alt_clk_pll_bypass_enable
+                0x1e006524                alt_clk_pll_is_bypassed
+                0x1e006658                alt_clk_pll_source_get
+                0x1e006774                alt_clk_clock_disable
+                0x1e006bf0                alt_clk_clock_enable
+                0x1e0070ac                alt_clk_is_enabled
+                0x1e0075e8                alt_clk_source_get
+                0x1e007d74                alt_clk_source_set
+                0x1e00825c                alt_clk_ext_clk_freq_set
+                0x1e008434                alt_clk_ext_clk_freq_get
+                0x1e0084ec                alt_clk_pll_cfg_get
+                0x1e008a6c                alt_clk_pll_cfg_set
+                0x1e008fe4                alt_clk_pll_vco_cfg_get
+                0x1e009890                alt_clk_pll_vco_cfg_set
+                0x1e009c98                alt_clk_pll_vco_freq_get
+                0x1e00a21c                alt_clk_pll_guard_band_get
+                0x1e00a2c0                alt_clk_pll_guard_band_set
+                0x1e00a3c4                alt_clk_divider_get
+                0x1e00b070                alt_clk_divider_set
+                0x1e00d210                alt_clk_freq_get
+                0x1e00ed64                alt_clk_irq_disable
+                0x1e00edc8                alt_clk_irq_enable
+                0x1e00ee28                alt_clk_group_cfg_raw_get
+                0x1e00f1bc                alt_clk_group_cfg_raw_set
+                0x1e00f590                alt_clk_pll_cntr_maxfreq_recalc
+                0x1e00f910                alt_clk_clkmgr_reinit
+                0x1e00fbb4                alt_clk_clkmgr_uninit
+ .text          0x1e00fbdc     0x1120 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+                0x1e00ffb4                alt_fpga_init
+                0x1e00ffd0                alt_fpga_uninit
+                0x1e00ffec                alt_fpga_control_enable
+                0x1e010024                alt_fpga_control_disable
+                0x1e01005c                alt_fpga_control_is_enabled
+                0x1e01009c                alt_fpga_state_get
+                0x1e0100e0                alt_fpga_mon_status_get
+                0x1e01010c                alt_fpga_reset_assert
+                0x1e010174                alt_fpga_reset_deassert
+                0x1e0101dc                alt_fpga_cfg_mode_get
+                0x1e010244                alt_fpga_cfg_mode_set
+                0x1e010958                alt_fpga_configure
+                0x1e0109a0                alt_fpga_istream_configure
+                0x1e0109e8                alt_fpga_gpi_read
+                0x1e010a30                alt_fpga_gpo_write
+                0x1e010aa0                alt_fpga_man_irq_disable
+                0x1e010b20                alt_fpga_man_irq_enable
+                0x1e010b84                alt_fpga_man_irq_type_get
+                0x1e010bbc                alt_fpga_man_irq_type_set
+                0x1e010c40                alt_fpga_man_irq_pol_get
+                0x1e010c78                alt_fpga_man_irq_pol_set
+ .text          0x1e010cfc     0x19a8 AMP_BM_REF_DESIGN/alt_interrupt.o
+                0x1e010d74                alt_int_global_init
+                0x1e010fa0                alt_int_global_uninit
+                0x1e010fbc                alt_int_global_enable
+                0x1e011000                alt_int_global_disable
+                0x1e011040                alt_int_global_enable_ns
+                0x1e011084                alt_int_global_disable_ns
+                0x1e0110c8                alt_int_global_enable_all
+                0x1e01110c                alt_int_global_disable_all
+                0x1e011150                alt_int_dist_secure_enable
+                0x1e011210                alt_int_dist_secure_disable
+                0x1e0112cc                alt_int_dist_is_secure
+                0x1e011380                alt_int_dist_enable
+                0x1e0113f0                alt_int_dist_disable
+                0x1e011460                alt_int_dist_is_enabled
+                0x1e011514                alt_int_dist_pending_set
+                0x1e0115bc                alt_int_dist_pending_clear
+                0x1e01162c                alt_int_dist_is_pending
+                0x1e0116bc                alt_int_dist_is_active
+                0x1e011770                alt_int_dist_priority_get
+                0x1e011800                alt_int_dist_priority_set
+                0x1e011858                alt_int_dist_target_get
+                0x1e0118e8                alt_int_dist_target_set
+                0x1e0119c8                alt_int_dist_trigger_get
+                0x1e011ac8                alt_int_dist_trigger_set
+                0x1e011d3c                alt_int_sgi_trigger
+                0x1e011e54                alt_int_cpu_init
+                0x1e011ecc                alt_int_cpu_uninit
+                0x1e011ee8                alt_int_cpu_enable
+                0x1e011f30                alt_int_cpu_disable
+                0x1e011f78                alt_int_cpu_enable_ns
+                0x1e011fbc                alt_int_cpu_disable_ns
+                0x1e012000                alt_int_cpu_enable_all
+                0x1e012044                alt_int_cpu_disable_all
+                0x1e012088                alt_int_cpu_config_get
+                0x1e01214c                alt_int_cpu_config_set
+                0x1e012224                alt_int_cpu_priority_mask_get
+                0x1e01225c                alt_int_cpu_priority_mask_set
+                0x1e0122ac                alt_int_cpu_binary_point_get
+                0x1e0122e4                alt_int_cpu_binary_point_set
+                0x1e012334                alt_int_cpu_binary_point_get_ns
+                0x1e01236c                alt_int_cpu_binary_point_set_ns
+                0x1e0123bc                alt_int_isr_register
+                0x1e012428                alt_int_isr_unregister
+                0x1e01248c                alt_int_util_cpu_count
+                0x1e0124b0                alt_int_util_int_count
+                0x1e0124d4                alt_int_util_cpu_current
+                0x1e0124f4                alt_int_handler_irq
+                0x1e0125c0                alt_Int_cb
+                0x1e012634                alt_Int_clr
+                0x1e012668                alt_irq_handler
+ .text          0x1e0126a4      0x2e4 AMP_BM_REF_DESIGN/utils.o
+                0x1e0126c8                test_fpga_setup
+                0x1e012724                test_bridge_setup
+                0x1e012798                socfpga_16550_start
+                0x1e0128f0                socfpga_16550_stop
+ .text          0x1e012988      0x118 AMP_BM_REF_DESIGN/alt_address_space.o
+                0x1e012988                alt_addr_space_remap
+ .text          0x1e012aa0       0xc8 AMP_BM_REF_DESIGN/alt_timers.o
+                0x1e012aa0                alt_gpt_all_tmr_uninit
+                0x1e012b34                alt_gpt_all_tmr_init
+ .text          0x1e012b68     0x1b40 AMP_BM_REF_DESIGN/alt_16550_uart.o
+                0x1e012e08                alt_16550_init
+                0x1e012f88                alt_16550_uninit
+                0x1e013018                alt_16550_reset
+                0x1e013044                alt_16550_enable
+                0x1e013090                alt_16550_disable
+                0x1e0130bc                alt_16550_read
+                0x1e013160                alt_16550_write
+                0x1e013200                alt_16550_fifo_enable
+                0x1e01327c                alt_16550_fifo_disable
+                0x1e0132f8                alt_16550_fifo_read
+                0x1e0133cc                alt_16550_fifo_write_safe
+                0x1e0134d0                alt_16550_fifo_write
+                0x1e01350c                alt_16550_fifo_clear_rx
+                0x1e0135b0                alt_16550_fifo_clear_tx
+                0x1e013654                alt_16550_fifo_clear_all
+                0x1e0136f8                alt_16550_fifo_size_get_rx
+                0x1e01379c                alt_16550_fifo_size_get_tx
+                0x1e013840                alt_16550_fifo_level_get_rx
+                0x1e0138d8                alt_16550_fifo_level_get_tx
+                0x1e013970                alt_16550_fifo_trigger_set_rx
+                0x1e013a50                alt_16550_fifo_trigger_set_tx
+                0x1e013b30                alt_16550_baudrate_get
+                0x1e013b90                alt_16550_baudrate_set
+                0x1e013c04                alt_16550_divisor_get
+                0x1e013c44                alt_16550_divisor_set
+                0x1e013dbc                alt_16550_int_enable_rx
+                0x1e013de8                alt_16550_int_disable_rx
+                0x1e013e14                alt_16550_int_enable_tx
+                0x1e013e40                alt_16550_int_disable_tx
+                0x1e013e6c                alt_16550_int_enable_line
+                0x1e013e98                alt_16550_int_disable_line
+                0x1e013ec4                alt_16550_int_enable_modem
+                0x1e013ef0                alt_16550_int_disable_modem
+                0x1e013f1c                alt_16550_int_disable_all
+                0x1e013f48                alt_16550_int_status_get
+                0x1e013fc0                alt_16550_line_config_set
+                0x1e014110                alt_16550_line_break_enable
+                0x1e014184                alt_16550_line_break_disable
+                0x1e0141f8                alt_16550_line_status_get
+                0x1e014260                alt_16550_uart_status_get
+                0x1e0143c4                alt_16550_flowcontrol_enable
+                0x1e014444                alt_16550_flowcontrol_disable
+                0x1e014470                alt_16550_loopback_enable
+                0x1e0144b4                alt_16550_loopback_disable
+                0x1e0144e0                alt_16550_modem_enable_out1
+                0x1e01450c                alt_16550_modem_disable_out1
+                0x1e014538                alt_16550_modem_enable_out2
+                0x1e014564                alt_16550_modem_disable_out2
+                0x1e014590                alt_16550_modem_enable_rts
+                0x1e0145bc                alt_16550_modem_disable_rts
+                0x1e0145e8                alt_16550_modem_enable_dtr
+                0x1e014614                alt_16550_modem_disable_dtr
+                0x1e014640                alt_16550_modem_status_get
+ .text          0x1e0146a8     0x1b3c AMP_BM_REF_DESIGN/alt_16550_buffer.o
+                0x1e015204                alt_16550_buffer_init
+                0x1e015458                alt_16550_buffer_uninit
+                0x1e0154b8                alt_16550_buffer_size_rx
+                0x1e0154ec                alt_16550_buffer_size_tx
+                0x1e015520                alt_16550_buffer_level_rx
+                0x1e0155bc                alt_16550_buffer_level_tx
+                0x1e015654                alt_16550_buffer_read_raw
+                0x1e0158c4                alt_16550_buffer_read_line
+                0x1e015d5c                alt_16550_buffer_write_raw
+                0x1e015f8c                alt_16550_buffer_write_line
+                0x1e01613c                alt_16550_buffer_echo_enable
+                0x1e0161a8                alt_16550_buffer_echo_disable
+ .text          0x1e0161e4     0x1200 AMP_BM_REF_DESIGN/alt_printf.o
+                0x1e0161e4                puts
+                0x1e016214                fwrite
+                0x1e016354                alt_snprintf
+                0x1e0163cc                alt_sprintf
+                0x1e016434                alt_printf
+                0x1e016484                fprintf
+                0x1e017120                alt_vfprintf
+ .text          0x1e0173e4       0xb4 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+                0x1e0173e4                memcmp
+ .text          0x1e017498       0xd8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+                0x1e017498                memcpy
+ .text          0x1e017570       0xf0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+                0x1e017570                memset
+ .text          0x1e017660       0x60 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+                0x1e017660                strlen
+ .text          0x1e0176c0       0xc8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+                0x1e0176c0                _vsnprintf_r
+                0x1e017744                vsnprintf
+ .text          0x1e017788        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .text          0x1e017788     0x1d98 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+                0x1e017788                _svfprintf_r
+ .text          0x1e019520     0x18a8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+                0x1e019718                _dtoa_r
+ .text          0x1e01adc8       0xd0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+                0x1e01adc8                _setlocale_r
+                0x1e01ae34                __locale_charset
+                0x1e01ae40                __locale_mb_cur_max
+                0x1e01ae50                __locale_msgcharset
+                0x1e01ae5c                __locale_cjk_lang
+                0x1e01ae64                _localeconv_r
+                0x1e01ae70                setlocale
+                0x1e01ae8c                localeconv
+ .text          0x1e01ae98      0x714 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+                0x1e01ae98                _malloc_r
+ .text          0x1e01b5ac      0x100 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+                0x1e01b5ac                memchr
+ .text          0x1e01b6ac        0x8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+                0x1e01b6ac                __malloc_lock
+                0x1e01b6b0                __malloc_unlock
+ .text          0x1e01b6b4      0xd2c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+                0x1e01b6b4                _Balloc
+                0x1e01b740                _Bfree
+                0x1e01b75c                __multadd
+                0x1e01b838                __s2b
+                0x1e01b920                __hi0bits
+                0x1e01b970                __lo0bits
+                0x1e01ba00                __i2b
+                0x1e01ba24                __multiply
+                0x1e01bc20                __pow5mult
+                0x1e01bd14                __lshift
+                0x1e01be10                __mcmp
+                0x1e01be74                __mdiff
+                0x1e01bfc4                __ulp
+                0x1e01c020                __b2d
+                0x1e01c0e8                __d2b
+                0x1e01c1f4                __ratio
+                0x1e01c284                _mprec_log10
+                0x1e01c2d8                __copybits
+                0x1e01c34c                __any_on
+ .text          0x1e01c3e0       0x54 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+                0x1e01c3e0                _sbrk_r
+ .text          0x1e01c434       0x84 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+                0x1e01c434                __fpclassifyd
+ .text          0x1e01c4b8      0x230 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+                0x1e01c4b8                strcmp
+ .text          0x1e01c6e8      0xf6c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+                0x1e01c6e8                __ssprint_r
+                0x1e01c870                _svfiprintf_r
+ .text          0x1e01d654       0x90 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+                0x1e01d654                _calloc_r
+ .text          0x1e01d6e4      0x360 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+                0x1e01d6e4                _malloc_trim_r
+                0x1e01d7e0                _free_r
+ .text          0x1e01da44      0x134 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+                0x1e01da44                memmove
+ .text          0x1e01db78      0x55c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+                0x1e01db78                _realloc_r
+ .text          0x1e01e0d4      0x1a8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+                0x1e01e0d4                cleanup_glue
+                0x1e01e100                _reclaim_reent
+                0x1e01e208                _wrapup_reent
+ .text          0x1e01e27c      0x114 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o)
+                0x1e01e27c                __aeabi_uidiv
+                0x1e01e27c                __udivsi3
+                0x1e01e370                __aeabi_uidivmod
+ .text          0x1e01e390        0x4 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_dvmd_tls.o)
+                0x1e01e390                __aeabi_idiv0
+                0x1e01e390                __aeabi_ldiv0
+ .text          0x1e01e394      0x41c C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_addsubdf3.o)
+                0x1e01e394                __aeabi_drsub
+                0x1e01e39c                __aeabi_dsub
+                0x1e01e39c                __subdf3
+                0x1e01e3a0                __aeabi_dadd
+                0x1e01e3a0                __adddf3
+                0x1e01e6b0                __floatunsidf
+                0x1e01e6b0                __aeabi_ui2d
+                0x1e01e6d4                __floatsidf
+                0x1e01e6d4                __aeabi_i2d
+                0x1e01e6fc                __aeabi_f2d
+                0x1e01e6fc                __extendsfdf2
+                0x1e01e73c                __floatundidf
+                0x1e01e73c                __aeabi_ul2d
+                0x1e01e750                __floatdidf
+                0x1e01e750                __aeabi_l2d
+ .text          0x1e01e7b0      0x49c C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivdf3.o)
+                0x1e01e7b0                __aeabi_dmul
+                0x1e01e7b0                __muldf3
+                0x1e01ea40                __divdf3
+                0x1e01ea40                __aeabi_ddiv
+ .text          0x1e01ec4c      0x144 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_cmpdf2.o)
+                0x1e01ec4c                __gtdf2
+                0x1e01ec4c                __gedf2
+                0x1e01ec54                __ltdf2
+                0x1e01ec54                __ledf2
+                0x1e01ec5c                __nedf2
+                0x1e01ec5c                __eqdf2
+                0x1e01ec5c                __cmpdf2
+                0x1e01ece4                __aeabi_cdrcmple
+                0x1e01ed00                __aeabi_cdcmpeq
+                0x1e01ed00                __aeabi_cdcmple
+                0x1e01ed18                __aeabi_dcmpeq
+                0x1e01ed30                __aeabi_dcmplt
+                0x1e01ed48                __aeabi_dcmple
+                0x1e01ed60                __aeabi_dcmpge
+                0x1e01ed78                __aeabi_dcmpgt
+ .text          0x1e01ed90       0x5c C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_fixdfsi.o)
+                0x1e01ed90                __aeabi_d2iz
+                0x1e01ed90                __fixdfsi
+ .text          0x1e01edec      0x2f8 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivsf3.o)
+                0x1e01edec                __mulsf3
+                0x1e01edec                __aeabi_fmul
+                0x1e01ef84                __aeabi_fdiv
+                0x1e01ef84                __divsf3
+ .text          0x1e01f0e4       0x3c C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_aeabi_uldivmod.o)
+                0x1e01f0e4                __aeabi_uldivmod
+ .text          0x1e01f120       0x84 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o)
+                0x1e01f120                __gnu_ldivmod_helper
+                0x1e01f164                __gnu_uldivmod_helper
+ .text          0x1e01f1a4      0x4dc C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+                0x1e01f1a4                __divdi3
+ .text          0x1e01f680      0x488 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+                0x1e01f680                __udivdi3
+ .text          0x1e01fb08       0x48 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_clzsi2.o)
+                0x1e01fb08                __clzsi2
+
+.glue_7         0x1e01fb50        0x0
+ .glue_7        0x00000000        0x0 linker stubs
+
+.glue_7t        0x1e01fb50        0x0
+ .glue_7t       0x00000000        0x0 linker stubs
+
+.vfp11_veneer   0x1e01fb50        0x0
+ .vfp11_veneer  0x00000000        0x0 linker stubs
+
+.v4_bx          0x1e01fb50        0x0
+ .v4_bx         0x00000000        0x0 linker stubs
+
+.iplt           0x1e01fb50        0x0
+ .iplt          0x00000000        0x0 AMP_BM_REF_DESIGN/start.o
+
+.rodata         0x1e01fb50      0xbc0
+ *(.rodata)
+ .rodata        0x1e01fb50      0x14c AMP_BM_REF_DESIGN/main.o
+ .rodata        0x1e01fc9c       0x10 AMP_BM_REF_DESIGN/gic.o
+ .rodata        0x1e01fcac       0x2c AMP_BM_REF_DESIGN/cache.o
+ .rodata        0x1e01fcd8       0x30 AMP_BM_REF_DESIGN/memlib.o
+ .rodata        0x1e01fd08      0x2e0 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .rodata        0x1e01ffe8      0x400 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .rodata        0x1e0203e8       0x2c AMP_BM_REF_DESIGN/alt_interrupt.o
+ .rodata        0x1e020414      0x18c AMP_BM_REF_DESIGN/utils.o
+ .rodata        0x1e0205a0        0x4 AMP_BM_REF_DESIGN/alt_printf.o
+ .rodata        0x1e0205a4        0x4 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+                0x1e0205a4                _global_impure_ptr
+ .rodata        0x1e0205a8       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .rodata        0x1e0205c8      0x128 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+                0x1e0205d8                __mprec_tens
+                0x1e0206a0                __mprec_tinytens
+                0x1e0206c8                __mprec_bigtens
+ .rodata        0x1e0206f0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+
+.rodata.str1.4  0x1e020710       0x64
+ .rodata.str1.4
+                0x1e020710        0x2 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+                                  0x4 (size before relaxing)
+ *fill*         0x1e020712        0x2 00
+ .rodata.str1.4
+                0x1e020714       0x42 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+                                 0x44 (size before relaxing)
+ *fill*         0x1e020756        0x2 00
+ .rodata.str1.4
+                0x1e020758       0x10 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+                                 0x14 (size before relaxing)
+ .rodata.str1.4
+                0x1e020768        0xc c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+                                 0x14 (size before relaxing)
+ .rodata.str1.4
+                0x00000000       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+
+.ARM.extab      0x1e020774        0x0
+ .ARM.extab     0x1e020774        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+ .ARM.extab     0x1e020774        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+
+.ARM.exidx      0x1e020774        0x8
+ .ARM.exidx     0x1e020774        0x8 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+ .ARM.exidx     0x1e02077c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+                                  0x8 (size before relaxing)
+
+.rel.dyn        0x1e02077c        0x0
+ .rel.iplt      0x00000000        0x0 AMP_BM_REF_DESIGN/start.o
+
+.data           0x1e020780     0x6dbc
+ *(.data)
+ .data          0x1e020780     0x6400 AMP_BM_REF_DESIGN/start.o
+                0x1e025b80                usr_stack_end
+ .data          0x1e026b80       0x1c AMP_BM_REF_DESIGN/main.o
+                0x1e026b94                next_seed
+                0x1e026b98                asp
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/exception.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/gic.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/mmu.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/bmlog.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/l2lock.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/cache.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/helper.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/memlib.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/mm.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .data          0x1e026b9c        0x0 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .data          0x1e026b9c       0xe0 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/utils.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_address_space.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_timers.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .data          0x1e026c7c        0x0 AMP_BM_REF_DESIGN/alt_printf.o
+ .data          0x1e026c7c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .data          0x1e026c7c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .data          0x1e026c7c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .data          0x1e026c7c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .data          0x1e026c7c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ *fill*         0x1e026c7c        0x4 00
+ .data          0x1e026c80      0x430 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+                0x1e026c80                _impure_ptr
+ .data          0x1e0270b0        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .data          0x1e0270b0        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .data          0x1e0270b0       0x7c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+                0x1e0270d0                __mb_cur_max
+ .data          0x1e02712c      0x410 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+                0x1e02712c                __malloc_av_
+                0x1e027534                __malloc_sbrk_base
+                0x1e027538                __malloc_trim_threshold
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .data          0x1e02753c        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_dvmd_tls.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_addsubdf3.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivdf3.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_cmpdf2.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_fixdfsi.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivsf3.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_aeabi_uldivmod.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+ .data          0x1e02753c        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_clzsi2.o)
+
+.igot.plt       0x1e02753c        0x0
+ .igot.plt      0x00000000        0x0 AMP_BM_REF_DESIGN/start.o
+
+.bss            0x1e028000     0x8010
+                0x1e028000                bss_start = .
+ *(.bss)
+ .bss           0x1e028000        0x0 AMP_BM_REF_DESIGN/start.o
+ .bss           0x1e028000       0x10 AMP_BM_REF_DESIGN/main.o
+                0x1e028008                data
+ .bss           0x1e028010        0x0 AMP_BM_REF_DESIGN/exception.o
+ .bss           0x1e028010     0x1fe0 AMP_BM_REF_DESIGN/gic.o
+ .bss           0x1e029ff0        0x0 AMP_BM_REF_DESIGN/mmu.o
+ .bss           0x1e029ff0       0x84 AMP_BM_REF_DESIGN/bmlog.o
+ .bss           0x1e02a074        0x0 AMP_BM_REF_DESIGN/l2lock.o
+ .bss           0x1e02a074        0x0 AMP_BM_REF_DESIGN/cache.o
+ .bss           0x1e02a074        0x0 AMP_BM_REF_DESIGN/helper.o
+ .bss           0x1e02a074        0x0 AMP_BM_REF_DESIGN/memlib.o
+ .bss           0x1e02a074        0x8 AMP_BM_REF_DESIGN/mm.o
+ .bss           0x1e02a07c        0x0 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .bss           0x1e02a07c        0x0 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .bss           0x1e02a07c        0x0 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .bss           0x1e02a07c        0x0 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .bss           0x1e02a07c      0x910 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .bss           0x1e02a98c        0x0 AMP_BM_REF_DESIGN/utils.o
+ .bss           0x1e02a98c        0x0 AMP_BM_REF_DESIGN/alt_address_space.o
+ .bss           0x1e02a98c        0x0 AMP_BM_REF_DESIGN/alt_timers.o
+ .bss           0x1e02a98c        0x0 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .bss           0x1e02a98c        0x0 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .bss           0x1e02a98c        0x8 AMP_BM_REF_DESIGN/alt_printf.o
+                0x1e02a98c                term0
+                0x1e02a990                term1
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .bss           0x1e02a994        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .bss           0x1e02a994        0xc c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+                0x1e02a994                _PathLocale
+                0x1e02a998                __mlocale_changed
+                0x1e02a99c                __nlocale_changed
+ .bss           0x1e02a9a0       0x34 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+                0x1e02a9a0                __malloc_top_pad
+                0x1e02a9a4                __malloc_current_mallinfo
+                0x1e02a9cc                __malloc_max_sbrked_mem
+                0x1e02a9d0                __malloc_max_total_mem
+ .bss           0x1e02a9d4        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .bss           0x1e02a9d4        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .bss           0x1e02a9d4        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .bss           0x1e02a9d4        0x4 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .bss           0x1e02a9d8        0x0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_dvmd_tls.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_addsubdf3.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivdf3.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_cmpdf2.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_fixdfsi.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivsf3.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+ .bss           0x1e02a9d8        0x0 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_clzsi2.o)
+                0x1e02a9d8                . = ALIGN (0x4)
+                0x1e02a9d8                bss_end = .
+ *fill*         0x1e02a9d8     0x1628 00
+ COMMON         0x1e02c000     0x4000 AMP_BM_REF_DESIGN/mmu.o
+                0x1e02c000                PageTable
+ COMMON         0x1e030000        0xc AMP_BM_REF_DESIGN/memlib.o
+                0x1e030000                mem_max_addr
+                0x1e030004                mem_heap
+                0x1e030008                mem_brk
+ COMMON         0x1e03000c        0x4 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+                0x1e03000c                errno
+LOAD AMP_BM_REF_DESIGN/main.o
+LOAD AMP_BM_REF_DESIGN/exception.o
+LOAD AMP_BM_REF_DESIGN/gic.o
+LOAD AMP_BM_REF_DESIGN/mmu.o
+LOAD AMP_BM_REF_DESIGN/start.o
+LOAD AMP_BM_REF_DESIGN/bmlog.o
+LOAD AMP_BM_REF_DESIGN/l2lock.o
+LOAD AMP_BM_REF_DESIGN/cache.o
+LOAD AMP_BM_REF_DESIGN/helper.o
+LOAD AMP_BM_REF_DESIGN/memlib.o
+LOAD AMP_BM_REF_DESIGN/mm.o
+LOAD AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+LOAD AMP_BM_REF_DESIGN/alt_bridge_manager.o
+LOAD AMP_BM_REF_DESIGN/alt_clock_manager.o
+LOAD AMP_BM_REF_DESIGN/alt_fpga_manager.o
+LOAD AMP_BM_REF_DESIGN/alt_interrupt.o
+LOAD AMP_BM_REF_DESIGN/utils.o
+LOAD AMP_BM_REF_DESIGN/alt_address_space.o
+LOAD AMP_BM_REF_DESIGN/alt_timers.o
+LOAD AMP_BM_REF_DESIGN/alt_16550_uart.o
+LOAD AMP_BM_REF_DESIGN/alt_16550_buffer.o
+LOAD AMP_BM_REF_DESIGN/alt_printf.o
+LOAD c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libm.a
+LOAD c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a
+LOAD C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a
+OUTPUT(cpu0.axf elf32-littlearm)
+
+.ARM.attributes
+                0x00000000       0x33
+ .ARM.attributes
+                0x00000000       0x23 AMP_BM_REF_DESIGN/start.o
+ .ARM.attributes
+                0x00000023       0x37 AMP_BM_REF_DESIGN/main.o
+ .ARM.attributes
+                0x0000005a       0x27 AMP_BM_REF_DESIGN/exception.o
+ .ARM.attributes
+                0x00000081       0x37 AMP_BM_REF_DESIGN/gic.o
+ .ARM.attributes
+                0x000000b8       0x37 AMP_BM_REF_DESIGN/mmu.o
+ .ARM.attributes
+                0x000000ef       0x37 AMP_BM_REF_DESIGN/bmlog.o
+ .ARM.attributes
+                0x00000126       0x27 AMP_BM_REF_DESIGN/l2lock.o
+ .ARM.attributes
+                0x0000014d       0x37 AMP_BM_REF_DESIGN/cache.o
+ .ARM.attributes
+                0x00000184       0x27 AMP_BM_REF_DESIGN/helper.o
+ .ARM.attributes
+                0x000001ab       0x37 AMP_BM_REF_DESIGN/memlib.o
+ .ARM.attributes
+                0x000001e2       0x37 AMP_BM_REF_DESIGN/mm.o
+ .ARM.attributes
+                0x00000219       0x37 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .ARM.attributes
+                0x00000250       0x37 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .ARM.attributes
+                0x00000287       0x37 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .ARM.attributes
+                0x000002be       0x37 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .ARM.attributes
+                0x000002f5       0x37 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .ARM.attributes
+                0x0000032c       0x37 AMP_BM_REF_DESIGN/utils.o
+ .ARM.attributes
+                0x00000363       0x37 AMP_BM_REF_DESIGN/alt_address_space.o
+ .ARM.attributes
+                0x0000039a       0x37 AMP_BM_REF_DESIGN/alt_timers.o
+ .ARM.attributes
+                0x000003d1       0x37 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .ARM.attributes
+                0x00000408       0x37 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .ARM.attributes
+                0x0000043f       0x37 AMP_BM_REF_DESIGN/alt_printf.o
+ .ARM.attributes
+                0x00000476       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .ARM.attributes
+                0x000004a6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .ARM.attributes
+                0x000004d6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000506       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .ARM.attributes
+                0x00000536       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .ARM.attributes
+                0x00000566       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000596       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .ARM.attributes
+                0x000005c6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .ARM.attributes
+                0x000005f6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .ARM.attributes
+                0x00000626       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .ARM.attributes
+                0x00000656       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .ARM.attributes
+                0x00000686       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x000006b6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .ARM.attributes
+                0x000006e6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x00000716       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .ARM.attributes
+                0x00000746       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .ARM.attributes
+                0x00000776       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .ARM.attributes
+                0x000007a6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .ARM.attributes
+                0x000007d6       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .ARM.attributes
+                0x00000806       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x00000836       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .ARM.attributes
+                0x00000866       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+ .ARM.attributes
+                0x00000896       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000008b0       0x18 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000008c8       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x000008e2       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x000008fc       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x00000916       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_fixdfsi.o)
+ .ARM.attributes
+                0x00000930       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_arm_muldivsf3.o)
+ .ARM.attributes
+                0x0000094a       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000964       0x32 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o)
+ .ARM.attributes
+                0x00000996       0x32 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+ .ARM.attributes
+                0x000009c8       0x32 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+ .ARM.attributes
+                0x000009fa       0x1a C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_clzsi2.o)
+
+.comment        0x00000000       0xa0
+ .comment       0x00000000       0x30 AMP_BM_REF_DESIGN/main.o
+                                 0x31 (size before relaxing)
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/gic.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/mmu.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/bmlog.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/cache.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/memlib.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/mm.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/utils.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_address_space.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_timers.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .comment       0x00000000       0x31 AMP_BM_REF_DESIGN/alt_printf.o
+ .comment       0x00000030       0x70 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+                                 0x71 (size before relaxing)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .comment       0x00000000       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+
+.debug_line     0x00000000     0x7617
+ .debug_line    0x00000000       0xdb AMP_BM_REF_DESIGN/start.o
+ .debug_line    0x000000db      0x428 AMP_BM_REF_DESIGN/main.o
+ .debug_line    0x00000503       0x7d AMP_BM_REF_DESIGN/exception.o
+ .debug_line    0x00000580      0x168 AMP_BM_REF_DESIGN/gic.o
+ .debug_line    0x000006e8       0xb9 AMP_BM_REF_DESIGN/mmu.o
+ .debug_line    0x000007a1      0x1e1 AMP_BM_REF_DESIGN/bmlog.o
+ .debug_line    0x00000982       0x63 AMP_BM_REF_DESIGN/l2lock.o
+ .debug_line    0x000009e5      0x125 AMP_BM_REF_DESIGN/cache.o
+ .debug_line    0x00000b0a      0x187 AMP_BM_REF_DESIGN/helper.o
+ .debug_line    0x00000c91       0x5e AMP_BM_REF_DESIGN/memlib.o
+ .debug_line    0x00000cef      0x13d AMP_BM_REF_DESIGN/mm.o
+ .debug_line    0x00000e2c      0x58c AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .debug_line    0x000013b8      0x158 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .debug_line    0x00001510     0x13ea AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_line    0x000028fa      0x2ad AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .debug_line    0x00002ba7      0x352 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .debug_line    0x00002ef9      0x1a8 AMP_BM_REF_DESIGN/utils.o
+ .debug_line    0x000030a1      0x123 AMP_BM_REF_DESIGN/alt_address_space.o
+ .debug_line    0x000031c4       0xea AMP_BM_REF_DESIGN/alt_timers.o
+ .debug_line    0x000032ae      0x31c AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .debug_line    0x000035ca      0x374 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_line    0x0000393e      0x4f1 AMP_BM_REF_DESIGN/alt_printf.o
+ .debug_line    0x00003e2f      0x156 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .debug_line    0x00003f85      0x18c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .debug_line    0x00004111      0x189 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .debug_line    0x0000429a      0x11a c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .debug_line    0x000043b4      0x1ad c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .debug_line    0x00004561      0x119 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .debug_line    0x0000467a      0x93e c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_line    0x00004fb8      0x75e c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .debug_line    0x00005716      0x1a8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .debug_line    0x000058be      0x2da c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_line    0x00005b98      0x176 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .debug_line    0x00005d0e      0x12b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .debug_line    0x00005e39      0x5ad c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_line    0x000063e6      0x181 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_line    0x00006567      0x12a c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .debug_line    0x00006691       0xc3 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .debug_line    0x00006754      0x610 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_line    0x00006d64      0x151 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_line    0x00006eb5      0x1f1 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .debug_line    0x000070a6      0x198 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .debug_line    0x0000723e      0x268 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .debug_line    0x000074a6      0x171 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+
+.debug_info     0x00000000    0x17e73
+ .debug_info    0x00000000       0x65 AMP_BM_REF_DESIGN/start.o
+ .debug_info    0x00000065     0x1b73 AMP_BM_REF_DESIGN/main.o
+ .debug_info    0x00001bd8       0x69 AMP_BM_REF_DESIGN/exception.o
+ .debug_info    0x00001c41      0x64b AMP_BM_REF_DESIGN/gic.o
+ .debug_info    0x0000228c       0xfb AMP_BM_REF_DESIGN/mmu.o
+ .debug_info    0x00002387      0x681 AMP_BM_REF_DESIGN/bmlog.o
+ .debug_info    0x00002a08       0x66 AMP_BM_REF_DESIGN/l2lock.o
+ .debug_info    0x00002a6e      0x324 AMP_BM_REF_DESIGN/cache.o
+ .debug_info    0x00002d92       0x66 AMP_BM_REF_DESIGN/helper.o
+ .debug_info    0x00002df8      0x100 AMP_BM_REF_DESIGN/memlib.o
+ .debug_info    0x00002ef8      0x36b AMP_BM_REF_DESIGN/mm.o
+ .debug_info    0x00003263      0xf15 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .debug_info    0x00004178      0x3f6 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .debug_info    0x0000456e     0x2465 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_info    0x000069d3      0x944 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .debug_info    0x00007317     0x13da AMP_BM_REF_DESIGN/alt_interrupt.o
+ .debug_info    0x000086f1      0xadb AMP_BM_REF_DESIGN/utils.o
+ .debug_info    0x000091cc      0x17d AMP_BM_REF_DESIGN/alt_address_space.o
+ .debug_info    0x00009349       0xbf AMP_BM_REF_DESIGN/alt_timers.o
+ .debug_info    0x00009408     0x126e AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .debug_info    0x0000a676      0xfee AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_info    0x0000b664     0x1086 AMP_BM_REF_DESIGN/alt_printf.o
+ .debug_info    0x0000c6ea      0x110 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .debug_info    0x0000c7fa      0x130 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .debug_info    0x0000c92a      0x116 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .debug_info    0x0000ca40       0xb1 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .debug_info    0x0000caf1      0xa6a c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .debug_info    0x0000d55b      0x966 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .debug_info    0x0000dec1     0x1015 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_info    0x0000eed6      0xdce c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .debug_info    0x0000fca4      0xc96 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .debug_info    0x0001093a      0xd6b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_info    0x000116a5      0x122 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .debug_info    0x000117c7      0x980 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .debug_info    0x00012147     0x14e6 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_info    0x0001362d      0xa56 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_info    0x00014083      0x142 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .debug_info    0x000141c5       0xe7 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .debug_info    0x000142ac      0xd97 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_info    0x00015043      0xa4e c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_info    0x00015a91      0xc40 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .debug_info    0x000166d1      0x12e c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .debug_info    0x000167ff      0xc10 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .debug_info    0x0001740f      0xa64 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+
+.debug_abbrev   0x00000000     0x3be2
+ .debug_abbrev  0x00000000       0x14 AMP_BM_REF_DESIGN/start.o
+ .debug_abbrev  0x00000014      0x317 AMP_BM_REF_DESIGN/main.o
+ .debug_abbrev  0x0000032b       0x14 AMP_BM_REF_DESIGN/exception.o
+ .debug_abbrev  0x0000033f      0x1d6 AMP_BM_REF_DESIGN/gic.o
+ .debug_abbrev  0x00000515       0x9a AMP_BM_REF_DESIGN/mmu.o
+ .debug_abbrev  0x000005af      0x182 AMP_BM_REF_DESIGN/bmlog.o
+ .debug_abbrev  0x00000731       0x14 AMP_BM_REF_DESIGN/l2lock.o
+ .debug_abbrev  0x00000745       0xf5 AMP_BM_REF_DESIGN/cache.o
+ .debug_abbrev  0x0000083a       0x14 AMP_BM_REF_DESIGN/helper.o
+ .debug_abbrev  0x0000084e       0x97 AMP_BM_REF_DESIGN/memlib.o
+ .debug_abbrev  0x000008e5      0x13e AMP_BM_REF_DESIGN/mm.o
+ .debug_abbrev  0x00000a23      0x162 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .debug_abbrev  0x00000b85       0xd5 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .debug_abbrev  0x00000c5a      0x246 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_abbrev  0x00000ea0      0x1c9 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .debug_abbrev  0x00001069      0x1aa AMP_BM_REF_DESIGN/alt_interrupt.o
+ .debug_abbrev  0x00001213      0x138 AMP_BM_REF_DESIGN/utils.o
+ .debug_abbrev  0x0000134b       0x84 AMP_BM_REF_DESIGN/alt_address_space.o
+ .debug_abbrev  0x000013cf       0x4e AMP_BM_REF_DESIGN/alt_timers.o
+ .debug_abbrev  0x0000141d      0x18e AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .debug_abbrev  0x000015ab      0x1d9 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_abbrev  0x00001784      0x25b AMP_BM_REF_DESIGN/alt_printf.o
+ .debug_abbrev  0x000019df       0x7c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .debug_abbrev  0x00001a5b       0x99 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .debug_abbrev  0x00001af4       0x8d c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .debug_abbrev  0x00001b81       0x6d c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .debug_abbrev  0x00001bee      0x1c8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .debug_abbrev  0x00001db6      0x166 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+ .debug_abbrev  0x00001f1c      0x2ea c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_abbrev  0x00002206      0x22b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .debug_abbrev  0x00002431      0x25e c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .debug_abbrev  0x0000268f      0x233 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_abbrev  0x000028c2       0xc4 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .debug_abbrev  0x00002986      0x179 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .debug_abbrev  0x00002aff      0x30e c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_abbrev  0x00002e0d      0x21b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_abbrev  0x00003028       0xc5 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .debug_abbrev  0x000030ed       0x86 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .debug_abbrev  0x00003173      0x262 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_abbrev  0x000033d5      0x1ba c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_abbrev  0x0000358f      0x1ea c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .debug_abbrev  0x00003779       0xa8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .debug_abbrev  0x00003821      0x1db c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .debug_abbrev  0x000039fc      0x1e6 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+
+.debug_aranges  0x00000000      0x560
+ .debug_aranges
+                0x00000000       0x20 AMP_BM_REF_DESIGN/start.o
+ .debug_aranges
+                0x00000020       0x20 AMP_BM_REF_DESIGN/main.o
+ .debug_aranges
+                0x00000040       0x20 AMP_BM_REF_DESIGN/exception.o
+ .debug_aranges
+                0x00000060       0x20 AMP_BM_REF_DESIGN/gic.o
+ .debug_aranges
+                0x00000080       0x20 AMP_BM_REF_DESIGN/mmu.o
+ .debug_aranges
+                0x000000a0       0x20 AMP_BM_REF_DESIGN/bmlog.o
+ .debug_aranges
+                0x000000c0       0x20 AMP_BM_REF_DESIGN/l2lock.o
+ .debug_aranges
+                0x000000e0       0x20 AMP_BM_REF_DESIGN/cache.o
+ .debug_aranges
+                0x00000100       0x20 AMP_BM_REF_DESIGN/helper.o
+ .debug_aranges
+                0x00000120       0x20 AMP_BM_REF_DESIGN/memlib.o
+ .debug_aranges
+                0x00000140       0x20 AMP_BM_REF_DESIGN/mm.o
+ .debug_aranges
+                0x00000160       0x20 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .debug_aranges
+                0x00000180       0x20 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .debug_aranges
+                0x000001a0       0x20 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_aranges
+                0x000001c0       0x20 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .debug_aranges
+                0x000001e0       0x20 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .debug_aranges
+                0x00000200       0x20 AMP_BM_REF_DESIGN/utils.o
+ .debug_aranges
+                0x00000220       0x20 AMP_BM_REF_DESIGN/alt_address_space.o
+ .debug_aranges
+                0x00000240       0x20 AMP_BM_REF_DESIGN/alt_timers.o
+ .debug_aranges
+                0x00000260       0x20 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .debug_aranges
+                0x00000280       0x20 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_aranges
+                0x000002a0       0x20 AMP_BM_REF_DESIGN/alt_printf.o
+ .debug_aranges
+                0x000002c0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .debug_aranges
+                0x000002e0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .debug_aranges
+                0x00000300       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .debug_aranges
+                0x00000320       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .debug_aranges
+                0x00000340       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .debug_aranges
+                0x00000360       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_aranges
+                0x00000380       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .debug_aranges
+                0x000003a0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .debug_aranges
+                0x000003c0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_aranges
+                0x000003e0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .debug_aranges
+                0x00000400       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .debug_aranges
+                0x00000420       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_aranges
+                0x00000440       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_aranges
+                0x00000460       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .debug_aranges
+                0x00000480       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .debug_aranges
+                0x000004a0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_aranges
+                0x000004c0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_aranges
+                0x000004e0       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .debug_aranges
+                0x00000500       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .debug_aranges
+                0x00000520       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .debug_aranges
+                0x00000540       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+
+.debug_loc      0x00000000     0xc73b
+ .debug_loc     0x00000000      0xa24 AMP_BM_REF_DESIGN/main.o
+ .debug_loc     0x00000a24      0x420 AMP_BM_REF_DESIGN/gic.o
+ .debug_loc     0x00000e44       0x2c AMP_BM_REF_DESIGN/mmu.o
+ .debug_loc     0x00000e70      0x14c AMP_BM_REF_DESIGN/bmlog.o
+ .debug_loc     0x00000fbc      0x1e4 AMP_BM_REF_DESIGN/cache.o
+ .debug_loc     0x000011a0       0x58 AMP_BM_REF_DESIGN/memlib.o
+ .debug_loc     0x000011f8      0x1b8 AMP_BM_REF_DESIGN/mm.o
+ .debug_loc     0x000013b0      0x580 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .debug_loc     0x00001930       0x58 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .debug_loc     0x00001988      0x718 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_loc     0x000020a0      0x4dc AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .debug_loc     0x0000257c      0x928 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .debug_loc     0x00002ea4       0xe8 AMP_BM_REF_DESIGN/utils.o
+ .debug_loc     0x00002f8c       0x2c AMP_BM_REF_DESIGN/alt_address_space.o
+ .debug_loc     0x00002fb8       0x58 AMP_BM_REF_DESIGN/alt_timers.o
+ .debug_loc     0x00003010      0xa50 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .debug_loc     0x00003a60      0x2ec AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_loc     0x00003d4c      0x298 AMP_BM_REF_DESIGN/alt_printf.o
+ .debug_loc     0x00003fe4       0xd3 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .debug_loc     0x000040b7      0x1ab c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .debug_loc     0x00004262      0x1f0 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .debug_loc     0x00004452       0x13 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .debug_loc     0x00004465      0x147 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .debug_loc     0x000045ac     0x1da1 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_loc     0x0000634d     0x1ebc c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .debug_loc     0x00008209       0xb3 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .debug_loc     0x000082bc      0x8b3 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_loc     0x00008b6f      0x157 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .debug_loc     0x00008cc6     0x165a c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_loc     0x0000a320       0x26 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_loc     0x0000a346       0x75 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .debug_loc     0x0000a3bb       0x26 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .debug_loc     0x0000a3e1     0x1018 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_loc     0x0000b3f9      0x179 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_loc     0x0000b572      0x370 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .debug_loc     0x0000b8e2      0x1fe c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .debug_loc     0x0000bae0      0xa7f c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .debug_loc     0x0000c55f      0x1dc c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+
+.debug_str      0x00000000     0x8604
+ .debug_str     0x00000000     0x292b AMP_BM_REF_DESIGN/main.o
+                               0x29ed (size before relaxing)
+ .debug_str     0x0000292b      0x1f8 AMP_BM_REF_DESIGN/gic.o
+                                0x2d3 (size before relaxing)
+ .debug_str     0x00002b23       0x41 AMP_BM_REF_DESIGN/mmu.o
+                                 0xf8 (size before relaxing)
+ .debug_str     0x00002b64       0xbc AMP_BM_REF_DESIGN/bmlog.o
+                                0x494 (size before relaxing)
+ .debug_str     0x00002c20       0xde AMP_BM_REF_DESIGN/cache.o
+                                0x1ac (size before relaxing)
+ .debug_str     0x00002cfe       0x53 AMP_BM_REF_DESIGN/memlib.o
+                                0x10f (size before relaxing)
+ .debug_str     0x00002d51       0xcf AMP_BM_REF_DESIGN/mm.o
+                                0x1ae (size before relaxing)
+ .debug_str     0x00002e20      0xb91 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+                                0xf08 (size before relaxing)
+ .debug_str     0x000039b1      0x762 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+                                0x881 (size before relaxing)
+ .debug_str     0x00004113     0x1114 AMP_BM_REF_DESIGN/alt_clock_manager.o
+                               0x1821 (size before relaxing)
+ .debug_str     0x00005227      0x734 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+                                0x93b (size before relaxing)
+ .debug_str     0x0000595b      0x76d AMP_BM_REF_DESIGN/alt_interrupt.o
+                               0x236e (size before relaxing)
+ .debug_str     0x000060c8      0x4da AMP_BM_REF_DESIGN/utils.o
+                               0x2289 (size before relaxing)
+ .debug_str     0x000065a2       0xe2 AMP_BM_REF_DESIGN/alt_address_space.o
+                                0x355 (size before relaxing)
+ .debug_str     0x00006684       0x4b AMP_BM_REF_DESIGN/alt_timers.o
+                                0x11e (size before relaxing)
+ .debug_str     0x000066cf      0x8f0 AMP_BM_REF_DESIGN/alt_16550_uart.o
+                               0x1375 (size before relaxing)
+ .debug_str     0x00006fbf      0x270 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+                               0x218d (size before relaxing)
+ .debug_str     0x0000722f      0x4bf AMP_BM_REF_DESIGN/alt_printf.o
+                                0x65e (size before relaxing)
+ .debug_str     0x000076ee       0xc1 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+                                0x158 (size before relaxing)
+ .debug_str     0x000077af       0xb8 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+                                0x191 (size before relaxing)
+ .debug_str     0x00007867       0x46 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+                                0x16c (size before relaxing)
+ .debug_str     0x000078ad       0x48 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+                                0x165 (size before relaxing)
+ .debug_str     0x000078f5       0x90 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+                                0x554 (size before relaxing)
+ .debug_str     0x00007985       0x95 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-impure.o)
+                                0x522 (size before relaxing)
+ .debug_str     0x00007a1a      0x197 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+                                0x6ed (size before relaxing)
+ .debug_str     0x00007bb1      0x13f c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+                                0x609 (size before relaxing)
+ .debug_str     0x00007cf0      0x253 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+                                0x778 (size before relaxing)
+ .debug_str     0x00007f43      0x206 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+                                0x6f9 (size before relaxing)
+ .debug_str     0x00008149       0x5b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+                                0x184 (size before relaxing)
+ .debug_str     0x000081a4       0x6b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+                                0x52b (size before relaxing)
+ .debug_str     0x0000820f       0xf6 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+                                0x616 (size before relaxing)
+ .debug_str     0x00008305       0x72 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+                                0x559 (size before relaxing)
+ .debug_str     0x00008377       0xae c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+                                0x1aa (size before relaxing)
+ .debug_str     0x00008425       0x59 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+                                0x16f (size before relaxing)
+ .debug_str     0x0000847e       0x29 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+                                0x660 (size before relaxing)
+ .debug_str     0x000084a7       0x19 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+                                0x54a (size before relaxing)
+ .debug_str     0x000084c0       0x3c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+                                0x64b (size before relaxing)
+ .debug_str     0x000084fc       0x4b c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+                                0x18b (size before relaxing)
+ .debug_str     0x00008547       0x4c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+                                0x5cb (size before relaxing)
+ .debug_str     0x00008593       0x71 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+                                0x547 (size before relaxing)
+
+.debug_frame    0x00000000     0x2ef8
+ .debug_frame   0x00000000      0x658 AMP_BM_REF_DESIGN/main.o
+ .debug_frame   0x00000658      0x270 AMP_BM_REF_DESIGN/gic.o
+ .debug_frame   0x000008c8       0x28 AMP_BM_REF_DESIGN/mmu.o
+ .debug_frame   0x000008f0       0xe4 AMP_BM_REF_DESIGN/bmlog.o
+ .debug_frame   0x000009d4      0x150 AMP_BM_REF_DESIGN/cache.o
+ .debug_frame   0x00000b24       0x44 AMP_BM_REF_DESIGN/memlib.o
+ .debug_frame   0x00000b68      0x11c AMP_BM_REF_DESIGN/mm.o
+ .debug_frame   0x00000c84      0x330 AMP_BM_REF_DESIGN/alt_generalpurpose_io.o
+ .debug_frame   0x00000fb4       0x48 AMP_BM_REF_DESIGN/alt_bridge_manager.o
+ .debug_frame   0x00000ffc      0x43c AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_frame   0x00001438      0x2e8 AMP_BM_REF_DESIGN/alt_fpga_manager.o
+ .debug_frame   0x00001720      0x538 AMP_BM_REF_DESIGN/alt_interrupt.o
+ .debug_frame   0x00001c58       0xa4 AMP_BM_REF_DESIGN/utils.o
+ .debug_frame   0x00001cfc       0x28 AMP_BM_REF_DESIGN/alt_address_space.o
+ .debug_frame   0x00001d24       0x44 AMP_BM_REF_DESIGN/alt_timers.o
+ .debug_frame   0x00001d68      0x628 AMP_BM_REF_DESIGN/alt_16550_uart.o
+ .debug_frame   0x00002390      0x1e4 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_frame   0x00002574      0x1bc AMP_BM_REF_DESIGN/alt_printf.o
+ .debug_frame   0x00002730       0x28 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcmp.o)
+ .debug_frame   0x00002758       0x2c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memcpy-stub.o)
+ .debug_frame   0x00002784       0x28 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memset.o)
+ .debug_frame   0x000027ac       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strlen.o)
+ .debug_frame   0x000027cc       0x48 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-vsnprintf.o)
+ .debug_frame   0x00002814       0x3c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_frame   0x00002850       0x64 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-dtoa.o)
+ .debug_frame   0x000028b4       0x98 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-locale.o)
+ .debug_frame   0x0000294c       0x38 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_frame   0x00002984       0x2c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memchr-stub.o)
+ .debug_frame   0x000029b0       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mlock.o)
+ .debug_frame   0x000029e0      0x218 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_frame   0x00002bf8       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_frame   0x00002c18       0x20 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-s_fpclassify.o)
+ .debug_frame   0x00002c38       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-strcmp.o)
+ .debug_frame   0x00002c68       0x64 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_frame   0x00002ccc       0x28 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_frame   0x00002cf4       0x50 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-freer.o)
+ .debug_frame   0x00002d44       0x2c c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-memmove.o)
+ .debug_frame   0x00002d70       0x38 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)
+ .debug_frame   0x00002da8       0x68 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reent.o)
+ .debug_frame   0x00002e10       0x20 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00002e30       0x58 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(bpabi.o)
+ .debug_frame   0x00002e88       0x38 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_divdi3.o)
+ .debug_frame   0x00002ec0       0x38 C:/Program Files (x86)/CodeSourcery/Sourcery_CodeBench_Lite_for_ARM_EABI/lib/gcc/arm-none-eabi/4.6.3\libgcc.a(_udivdi3.o)
+
+.debug_ranges   0x00000000      0x370
+ .debug_ranges  0x00000000       0x48 AMP_BM_REF_DESIGN/alt_clock_manager.o
+ .debug_ranges  0x00000048       0x48 AMP_BM_REF_DESIGN/alt_16550_buffer.o
+ .debug_ranges  0x00000090      0x148 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfprintf.o)
+ .debug_ranges  0x000001d8       0x40 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mallocr.o)
+ .debug_ranges  0x00000218       0x30 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-mprec.o)
+ .debug_ranges  0x00000248       0x40 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-sbrkr.o)
+ .debug_ranges  0x00000288       0x38 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-svfiprintf.o)
+ .debug_ranges  0x000002c0       0x18 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-callocr.o)
+ .debug_ranges  0x000002d8       0x98 c:/program files (x86)/codesourcery/sourcery_codebench_lite_for_arm_eabi/bin/../lib/gcc/arm-none-eabi/4.6.3/../../../../arm-none-eabi/lib\libc.a(lib_a-reallocr.o)

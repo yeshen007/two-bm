@@ -1,0 +1,36 @@
+/cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/spl/arch/arm/lib/crt0.o: \
+ crt0.S \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/config_cmd_defaults.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/config_defaults.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/socfpga_cyclone5.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/../../board/altera/socfpga/build.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/../../board/altera/socfpga/pinmux_config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/../../board/altera/socfpga/pll_config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/../../board/altera/socfpga/sdram/sdram_config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/../../board/altera/socfpga/reset_config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/socfpga_common.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/arch/hardware.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/arch/clock_manager.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/io.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/types.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/posix_types.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/stddef.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/posix_types.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/types.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/byteorder.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/byteorder/little_endian.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/compiler.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/compiler-gcc.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/compiler-gcc4.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/byteorder/swab.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/linux/byteorder/generic.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/memory.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/config_cmd_default.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/configs/../../board/altera/socfpga/iocsr_config_cyclone5.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm/config.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/config_fallbacks.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/config_uncmd_spl.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/asm-offsets.h \
+ /cygdrive/f/chenyuqin/SOC/201805/core_board_V2_QSPI/0806_PIO_EMIF_LOCKED_discharge_QSPI/proj/software/spl_bsp/uboot-socfpga/include/generated/generic-asm-offsets.h
